@@ -1,6 +1,6 @@
 <!-- Banner Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=1F6FEB¢er=true&vCenter=true&width=700&lines=Hi!+I'm+Dimas+Prastyo+Aditama;Information+Technology+Student;Android+%26+Backend+Developer" alt="Typing SVG" />
+  <img src="./banner.jpeg" alt="Dimas Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -25,8 +25,8 @@ I'm an Information Technology undergraduate student at **Universitas Muhammadiya
 Currently, I enjoy building end-to-end applications—from native Android apps with **Kotlin & Jetpack Compose** to RESTful APIs using **Node.js, Express.js, MySQL, and PostgreSQL**.
 
 ### Featured Projects
-* **HadirKu** — End-to-end full-stack attendance and class management app (Kotlin, Jetpack Compose, Node.js, Express.js, MySQL, JWT Auth, Swagger).
-* **TernakKU** — Livestock catalog Android application and REST API (Kotlin, Jetpack Compose, DataStore, OkHttp, Node.js, Express.js, MySQL/Sequelize).
+- **HadirKu** — End-to-end full-stack attendance and class management app (Kotlin, Jetpack Compose, Node.js, Express.js, MySQL, JWT Auth, Swagger).
+- **TernakKU** — Livestock catalog Android application and REST API (Kotlin, Jetpack Compose, DataStore, OkHttp, Node.js, Express.js, MySQL/Sequelize).
 
 ### GitHub Stats
 <p align="left">
