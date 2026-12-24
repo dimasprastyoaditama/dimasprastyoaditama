@@ -15,8 +15,14 @@
 ### Tech Stack
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,nodejs,express,mysql,postgres,supabase,js,html,css,git,github,postman,vercel,vscode&perline=8" />
+    <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,visualstudio,vscode,cpp,php,nodejs,express,mysql,postgres,supabase,js,html,css,git,github,postman,vercel&perline=9" />
   </a>
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/SQL%20Server%20(SSMS)-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
 </p>
 
 ### About Me
