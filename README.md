@@ -1,6 +1,6 @@
 <!-- Banner Header (bisa diganti link gambar banner buatanmu sendiri di Canva) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180§ion=header&text=Hi!%20I'm%20Dimas%20Prastyo%20Aditama&fontSize=34&fontColor=ffffff&fontAlignY=40&desc=Information%20Technology%20Student%20%7C%20Android%20%26%20Backend%20Developer&descAlignY=62&descSize=16" width="100%"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=1F6FEB¢er=true&vCenter=true&width=650&lines=Hi!+I'm+Dimas+Prastyo+Aditama;Information+Technology+Student;Android+%26+Backend+Developer" alt="Typing SVG" />
 </p>
 
 ### Tech Stack
